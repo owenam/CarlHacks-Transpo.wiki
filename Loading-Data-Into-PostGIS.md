@@ -10,4 +10,6 @@ Let's get some simple geospatial data and load it into PostGIS.
 
 2. Load blocks to database using shp2pgsql
 
-    `shp2pgsql`
+    `shp2pgsql -s 4269 ~/Downloads/tl_2010_27131_tabblock10/tl_2010_27131_tabblock10.shp > psql`
+
+3. View loaded data in QGIS or MapBox Studio
