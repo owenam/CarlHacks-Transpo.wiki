@@ -11,3 +11,5 @@
     - https://www.qgis.org/en/site/forusers/download.html
     - (MacPorts) port install qgis
     - http://www.kyngchaos.com/software/qgis
+- MapBox Studio
+    - https://www.mapbox.com/mapbox-studio
